@@ -14,7 +14,7 @@ const Box = () => {
     const [result, setresult] = useState("")
 
 
-    let r = () => {
+    let showResult= () => {
 
 
         if (from === "Binary" && to === "Binary") {
@@ -71,6 +71,7 @@ const Box = () => {
             let decimal = parseInt(octal, 8);
             setresult(decimal.toString());
 
+
         }
         else if (from === "Octal" && to === "Octal") {
             setresult(input)
@@ -124,7 +125,7 @@ const Box = () => {
             <p>{input} {from} <i class="fa-solid fa-right-left"></i> {result} {to}</p>
             <Result result={result} />
 
-            <button onClick={r} className='my-button'>Convert</button>
+            <button onClick={showResult} className='my-button'>Convert</button>
 
 
         </div>
